@@ -6,6 +6,14 @@
 
 ---
 
+<<<<<<< HEAD
+2. **SCA (Grype):**
+   * **Qué bloquea:** Vulnerabilidades en dependencias de severidad **High** o **Critical** (`severity-cutoff: high`, `fail-build: true`).
+   * **Qué solo avisa:** Severidades Medium, Low y Unknown.
+   * *Nota:* Juice Shop no incluye `package-lock.json`, por lo que todavía no se revisan las librerías de npm. Esto se completa en la Fase 4.
+
+   
+=======
 ## Protección de rama
 
 La rama `master` está protegida con las siguientes reglas:
@@ -51,3 +59,4 @@ Estas herramientas no forman parte del pipeline de GitHub Actions, pero compleme
 | Dependency-Track | Fuera del pipeline | Gestiona el SBOM y sus vulnerabilidades |
 | DefectDojo | Fuera del pipeline | Centraliza todos los hallazgos |
 | Dependabot | Fuera del pipeline | Genera PRs de actualización automáticos |
+>>>>>>> 40ceb286f3920d1c7677ac3d52f33b186d78b6aa
