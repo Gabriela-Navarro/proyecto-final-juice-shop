@@ -1,0 +1,18 @@
+rules:
+  - id: no-usar-eval
+    languages: [javascript, typescript]
+    severity: ERROR
+    message: "No usar eval porque permite ejecutar codigo que venga del usuario."
+    pattern: eval(...)
+
+  - id: no-usar-md5
+    languages: [javascript, typescript]
+    severity: WARNING
+    message: "MD5 es un hash debil, mejor usar sha256."
+    pattern: crypto.createHash("md5")
+
+  - id: no-usar-innerhtml
+    languages: [javascript, typescript]
+    severity: WARNING
+    message: "Evitar innerHTML cuando el contenido viene del usuario, puede causar XSS."
+    pattern: $EL.innerHTML = $X
