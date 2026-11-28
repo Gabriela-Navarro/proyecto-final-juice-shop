@@ -24,3 +24,5 @@ Basado en el Nivel 1 y 2 de OWASP ASVS, estos son los requisitos mínimos que el
 | **REQ-10** | V11.1.1 (Lógica) | Validar la lógica de negocio (ej. evitar precios negativos o cupones duplicados). | Juice Shop tiene retos que explotan fallos en el carrito de compras. |
 | **REQ-11** | V12.1.1 (Archivos) | Restringir la subida de archivos por tipo, tamaño y validar su contenido. | Hay endpoints para subir fotos de perfil que pueden ser explotados. |
 | **REQ-12** | V13.1.1 (API) | Validar el formato `Content-Type` y limitar los métodos HTTP permitidos en la API. | Endurecer las peticiones REST del backend. |
+| **REQ-13** | V2.10.4 (Secretos) | Asegurar que las llaves criptográficas y secretos (como JWT) no estén incrustados en el código fuente. | La llave privada RSA está escrita directamente en `insecurity.ts`. |
+| **REQ-14** | V14.5.3 (Configuración) | Configurar la cabecera `Access-Control-Allow-Origin` con una lista blanca de dominios confiables. | El servidor respondía con `*` (CORS permisivo). |
